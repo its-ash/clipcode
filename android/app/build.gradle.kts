@@ -17,7 +17,7 @@ android {
     defaultConfig {
         applicationId = "com.itsash.clipotp.clipotp"
         minSdk = 26
-        targetSdk = 34
+        targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
